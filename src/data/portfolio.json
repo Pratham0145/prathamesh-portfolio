@@ -1,0 +1,97 @@
+{
+  "profile": {
+    "name": "Prathamesh Mahaveer Patil",
+    "shortName": "Prathamesh",
+    "tagline": "I teach machines to think, then make them ship.",
+    "thought": [
+      "Agents that reason.",
+      "Pipelines that don't break.",
+      "Models that earn their keep."
+    ],
+    "role": "AI / ML Engineer",
+    "specialization": "Generative AI · Agents · Recommendation Systems",
+    "location": "Bengaluru, India",
+    "careerStart": "2023-01-01",
+    "resume": "/Prathamesh_Patil_Resume.docx",
+    "bio": "I'm an AI/ML engineer who designs and deploys production-grade ML and Generative AI systems for large-scale telecom use cases. Lately that means LangGraph multi-agent systems; before that, RAG pipelines, recommendation engines and time-series forecasting — the kind of work that turns 20M+ noisy records into something a business can act on.",
+    "social": {
+      "github": "https://github.com/Pratham0145",
+      "linkedin": "https://www.linkedin.com/in/prathamesh-m-patil-810024229",
+      "instagram": "",
+      "email": "prathameshece2022@gmail.com",
+      "phone": "+91 91875 85706",
+      "website": ""
+    }
+  },
+  "thoughts": [
+    "A model is only as good as the day it meets real users.",
+    "Most hallucinations are retrieval problems wearing a disguise.",
+    "Pick the boring, correct tool. Then make it fast."
+  ],
+  "services": [
+    {
+      "name": "Agentic AI",
+      "desc": "LangGraph multi-agent systems that plan, call tools and hand off cleanly."
+    },
+    {
+      "name": "RAG",
+      "desc": "Ingestion, embeddings, vector search and evals that keep answers grounded."
+    },
+    {
+      "name": "ML & Forecasting",
+      "desc": "Recommendation, segmentation and LSTM forecasting on 20M+ records."
+    },
+    {
+      "name": "MLOps",
+      "desc": "Airflow, MLflow, Docker and N8N — deployment and monitoring that hold up."
+    }
+  ],
+  "impactStats": [
+    {
+      "value": 20,
+      "prefix": "",
+      "suffix": "M+",
+      "label": "records"
+    },
+    {
+      "value": 32,
+      "prefix": "+",
+      "suffix": "%",
+      "label": "chatbot accuracy"
+    },
+    {
+      "value": -40,
+      "prefix": "",
+      "suffix": "%",
+      "label": "inference latency"
+    },
+    {
+      "value": -60,
+      "prefix": "",
+      "suffix": "%",
+      "label": "rule-writing effort"
+    }
+  ],
+  "experience": [
+    {
+      "company": "6D Technologies Ltd",
+      "role": "AI/ML Engineer — Generative AI & Recommendation Systems",
+      "start": "2023-01-01",
+      "location": "Bengaluru, India",
+      "summary": "Building agentic GenAI products and production ML systems for large-scale telecom customer data.",
+      "highlights": [
+        "Building Market Pulse: Firecrawl scraping plus LangGraph multi-step agents that normalize competitor data and generate feature gaps, pros and cons — owned UI and backend.",
+        "Building Universal Product Creation (UPC): a LangGraph multi-agent system that creates products from user inputs, with backend services and integrations.",
+        "Adding AI features to the CRM platform, bringing LLM-driven assistance into day-to-day workflows.",
+        "Shipped an end-to-end RAG pipeline (ingestion, embeddings, vector search, LLM inference) that improved chatbot accuracy by 32% and cut customer support workload.",
+        "Optimized LLM inference with prompt engineering and context filtering, reducing hallucinations and improving response relevance in production.",
+        "Benchmarked Chroma vs Redis as vector DBs; picked Redis for sub-300ms retrieval and cut inference latency 40%.",
+        "Designed a multi-stage recommendation system (RFM segmentation + FP-Growth + XGBoost ranking) on 20M+ telecom transactions — lifted conversion 15%.",
+        "Deployed an LSTM time-series forecasting model on 20M+ records for revenue prediction, improving forecast accuracy by 20%.",
+        "Built a Text-to-Rule NLP system with LLM intent parsing and entity extraction, reducing manual rule creation effort by 60%.",
+        "Orchestrated event-driven ML/LLM workflows on Seahorse + N8N with WebSocket orchestration for real-time processing."
+      ]
+    }
+  ],
+  "testimonials": []
+}
