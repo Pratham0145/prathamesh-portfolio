@@ -1,6 +1,10 @@
 import { useEffect, useRef } from "react";
 import { toolSlug } from "@/lib/toolAliases";
 import { SkillLogo } from "./SkillLogo";
+import { bundledToolIcon } from "@/lib/toolIcons";
+import { customLogoFile } from "@/lib/customLogos";
+
+
 
 const LAYERS = [
   { size: 26, opacity: 0.12, blur: 1.5 },
@@ -12,7 +16,7 @@ const LAYERS = [
 const seed = (i: number, k: number) => { const x = Math.sin(i * 12.9898 + k * 78.233) * 43758.5453; return x - Math.floor(x); };
 
 export function FloatingLogos({ tools }: { tools: string[] }) {
-  const logos = tools.map((name) => ({ name, slug: toolSlug(name) })).filter((t): t is { name: string; slug: string } => !!t.slug).slice(0, 16);
+  const logos = tools.filter((n) => toolSlug(n) || bundledToolIcon(n) || customLogoFile(n)).map((name) => ({ name })).slice(0, 16);
   const refs = useRef<(HTMLDivElement | null)[]>([]);
 
   useEffect(() => {

@@ -1,3 +1,9 @@
 {
-  "extra": ["LangGraph", "LangChain", "LlamaIndex", "Hugging Face", "RAG", "PyTorch", "TensorFlow", "Scikit-learn", "XGBoost", "Redis", "Chroma", "FastAPI", "Streamlit", "Python", "MySQL", "SingleStoreDB", "Airflow", "MLflow", "Docker", "N8N", "Git", "Linux"]
+  "extra": [
+    "Pandas", "NumPy", "Matplotlib", "Scikit-learn", "XGBoost", "PyTorch", "TensorFlow", "ANN", "RNN", "LSTM", "Transformers",
+    "LangGraph", "LangChain", "LlamaIndex", "Hugging Face", "RAG", "Firecrawl", "Playwright", "Patchright",
+    "Chroma", "Pinecone", "Supabase", "Redis", "MySQL", "PostgreSQL", "SingleStoreDB",
+    "Python", "FastAPI", "Flask", "Streamlit", "React", "HTML", "CSS",
+    "n8n", "Make.com", "Sim.ai", "Airflow", "MLflow", "Metabase", "Superset", "Docker", "Git", "GitHub Actions", "Linux", "AWS", "GCP"
+  ]
 }
