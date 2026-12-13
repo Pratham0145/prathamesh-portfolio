@@ -79,7 +79,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Prathamesh — AI / ML Engineer" },
+      { title: "Prathamesh Patil — AI / ML Engineer" },
+      { name: "google-site-verification", content: "6itOY2C3vlsprIvN5qJe64pQnsXMcE-Vow5lH75hpZc" },
       {
         name: "description",
         content: "Portfolio of Prathamesh — AI / ML engineer building agents and production ML.",
