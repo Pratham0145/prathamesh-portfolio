@@ -21,9 +21,33 @@ import { ProgressRail } from "@/components/space/ProgressRail";
 import { getRequestOrigin } from "@/lib/origin.functions";
 import shareImage from "@/assets/og-home.jpg.asset.json";
 
-const TITLE = "Prathamesh — AI / ML Engineer";
+const SITE_URL = "https://prathamesh-portfolio-indol.vercel.app";
+const TITLE = "Prathamesh Patil | AI / ML Engineer, Generative AI & RAG";
 const DESCRIPTION =
-  "Prathamesh is an AI / ML engineer building LangGraph multi-agent systems and production ML. Agents that reason. Pipelines that don't break. Models that earn their keep.";
+  "Prathamesh Patil is an AI / ML engineer in Bengaluru, India, building production RAG systems, LangGraph multi-agent workflows and LLM applications for telecom.";
+
+const PERSON_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Prathamesh Patil",
+  alternateName: "Prathamesh Mahaveer Patil",
+  jobTitle: "AI / ML Engineer",
+  url: SITE_URL,
+  worksFor: { "@type": "Organization", name: "6D Technologies" },
+  address: { "@type": "PostalAddress", addressLocality: "Bengaluru", addressCountry: "IN" },
+  sameAs: [
+    "https://github.com/Pratham0145",
+    "https://www.linkedin.com/in/prathamesh-m-patil-810024229",
+  ],
+  knowsAbout: [
+    "Generative AI",
+    "Retrieval-Augmented Generation",
+    "LLM agents",
+    "LangGraph",
+    "Recommendation systems",
+    "Time-series forecasting",
+  ],
+};
 
 export const Route = createFileRoute("/")({
   validateSearch: (search: Record<string, unknown>): { moreProjectsFilter?: string } =>
@@ -47,6 +71,9 @@ export const Route = createFileRoute("/")({
         { property: "og:title", content: TITLE },
         { property: "og:description", content: DESCRIPTION },
         { property: "og:type", content: "website" },
+        { property: "og:url", content: SITE_URL },
+        { property: "og:site_name", content: "Prathamesh Patil" },
+        { property: "og:locale", content: "en_IN" },
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:title", content: TITLE },
         { name: "twitter:description", content: DESCRIPTION },
@@ -63,6 +90,8 @@ export const Route = createFileRoute("/")({
             ]
           : []),
       ],
+      links: [{ rel: "canonical", href: SITE_URL }],
+      scripts: [{ type: "application/ld+json", children: JSON.stringify(PERSON_SCHEMA) }],
     };
   },
   errorComponent: HomeError,
