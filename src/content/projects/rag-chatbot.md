@@ -3,6 +3,7 @@ title: Telecom RAG Assistant
 subtitle: Retrieval-Augmented Generation for customer support
 role: Lead engineer
 featured: false
+group: earlier
 order: 3
 cover: rag-chatbot
 stack:

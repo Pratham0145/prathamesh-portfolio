@@ -3,8 +3,10 @@ title: Multi-stage Recommendation Engine
 subtitle: RFM + FP-Growth + XGBoost on 20M+ records
 role: Creator
 featured: false
-order: 4
+order: 1
 cover: reco-engine
+scene: graph
+group: earlier
 stack:
   - XGBoost
   - Scikit-learn

@@ -13,16 +13,23 @@ async function listFiles(): Promise<string[]> {
     if (!res.ok) throw new Error(`jsDelivr ${res.status}`);
     const { files } = (await res.json()) as { files: { name: string }[] };
     const prefix = `/${FOLDER}/`;
-    return files.map((f) => f.name).filter((n) => n.startsWith(prefix) && n.endsWith(".md") && !n.slice(prefix.length).includes("/")).map((n) => n.slice(prefix.length));
+    return files
+      .map((f) => f.name)
+      .filter(
+        (n) => n.startsWith(prefix) && n.endsWith(".md") && !n.slice(prefix.length).includes("/"),
+      )
+      .map((n) => n.slice(prefix.length));
   }
 }
 
 export async function fetchRemotePosts(): Promise<BlogPost[]> {
   const names = await listFiles();
-  const posts = await Promise.all(names.map(async (name) => {
-    const res = await fetch(RAW_BASE + encodeURIComponent(name));
-    if (!res.ok) return null;
-    return parsePost(name, await res.text(), RAW_BASE);
-  }));
+  const posts = await Promise.all(
+    names.map(async (name) => {
+      const res = await fetch(RAW_BASE + encodeURIComponent(name));
+      if (!res.ok) return null;
+      return parsePost(name, await res.text(), RAW_BASE);
+    }),
+  );
   return posts.filter((p): p is BlogPost => p !== null);
 }

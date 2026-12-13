@@ -2,9 +2,10 @@
 title: Universal Product Creation
 subtitle: Multi-agent product creation from user inputs
 role: Engineer
-featured: false
-order: 2
+featured: true
+order: 3
 cover: upc
+scene: graph
 stack:
   - LangGraph
   - FastAPI

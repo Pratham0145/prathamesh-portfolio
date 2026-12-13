@@ -1,18 +1,25 @@
+import type { SceneType } from "@/lib/scenes";
+import type { ProjectGroup } from "@/lib/projectGroups";
+
 export interface Social {
   github?: string;
   instagram?: string;
   linkedin?: string;
   email?: string;
-  phone?: string;
   website?: string;
 }
 
 export interface Profile {
+  /** Full name: never shown to visitors, kept for the resume and structured data. */
   name: string;
+  /** The name visitors see everywhere. */
   shortName: string;
   tagline: string;
+  /** Short lines shown in the hero as large quotes, revealed one after another. */
   thought: string[];
   role: string;
+  /** Current company, as shown on the company nebula screen. */
+  company: string;
   specialization: string;
   location: string;
   careerStart: string;
@@ -45,6 +52,10 @@ export interface Project {
   github: string;
   image: string;
   cover: string;
+  /** Optional frontmatter key; falls back to "orb". */
+  scene: SceneType;
+  /** Optional frontmatter key: "earlier", "personal" or "labs"; anything else is the main stack. */
+  group: ProjectGroup;
   description: string;
 }
 
@@ -76,6 +87,7 @@ export interface Service {
   desc: string;
 }
 
+/** Kept as data (the only numbers allowed on the home page); not shown at the moment. */
 export interface ImpactStat {
   value: number;
   prefix: string;

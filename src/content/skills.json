@@ -1,9 +1,37 @@
 {
-  "extra": [
-    "Pandas", "NumPy", "Matplotlib", "Scikit-learn", "XGBoost", "PyTorch", "TensorFlow", "ANN", "RNN", "LSTM", "Transformers",
-    "LangGraph", "LangChain", "LlamaIndex", "Hugging Face", "RAG", "Firecrawl", "Playwright", "Patchright",
-    "Chroma", "Pinecone", "Supabase", "Redis", "MySQL", "PostgreSQL", "SingleStoreDB",
-    "Python", "FastAPI", "Flask", "Streamlit", "React", "HTML", "CSS",
-    "n8n", "Make.com", "Sim.ai", "Airflow", "MLflow", "Metabase", "Superset", "Docker", "Git", "GitHub Actions", "Linux", "AWS", "GCP"
+  "groups": [
+    {
+      "group": "LLM & Agents",
+      "items": [
+        "LangGraph",
+        "LangChain",
+        "LlamaIndex",
+        "Hugging Face",
+        "Transformers",
+        "RAG",
+        "Firecrawl",
+        "Playwright"
+      ]
+    },
+    {
+      "group": "ML & Deep Learning",
+      "items": ["PyTorch", "TensorFlow", "Scikit-learn", "LSTM", "Pandas", "NumPy", "Matplotlib"]
+    },
+    {
+      "group": "Data & Storage",
+      "items": ["Redis", "SingleStoreDB", "Pinecone", "Supabase", "MySQL", "PostgreSQL"]
+    },
+    {
+      "group": "Backend & Web",
+      "items": ["Python", "FastAPI", "Flask", "Streamlit", "React", "HTML", "CSS"]
+    },
+    {
+      "group": "Automation & Tools",
+      "items": ["n8n", "Make.com", "Sim.ai", "Airflow", "Metabase", "Superset"]
+    },
+    {
+      "group": "Cloud & DevOps",
+      "items": ["Docker", "Git", "GitHub Actions", "Linux", "AWS", "GCP", "MLflow", "Langfuse"]
+    }
   ]
 }

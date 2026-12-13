@@ -3,8 +3,10 @@ title: Revenue Forecasting with LSTM
 subtitle: Time-series deep learning for revenue planning
 role: Creator
 featured: false
-order: 5
+order: 2
 cover: revenue-lstm
+scene: ribbon
+group: earlier
 stack:
   - PyTorch
   - TensorFlow

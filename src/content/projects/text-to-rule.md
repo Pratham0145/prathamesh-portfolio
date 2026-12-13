@@ -3,8 +3,10 @@ title: Text-to-Rule NLP
 subtitle: LLM intent parsing for business rules
 role: Creator
 featured: false
-order: 6
+order: 3
 cover: text-to-rule
+scene: orb
+group: earlier
 stack:
   - Transformers
   - FastAPI

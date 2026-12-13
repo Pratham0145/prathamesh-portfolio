@@ -3,8 +3,9 @@ title: Market Pulse
 subtitle: Competitive intelligence and gap analysis
 role: UI & backend
 featured: true
-order: 1
+order: 2
 cover: market-pulse
+scene: radar
 stack:
   - LangGraph
   - Firecrawl

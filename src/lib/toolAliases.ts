@@ -1,4 +1,4 @@
-/** Tool name → Simple Icons slug. Keys are normalised names; null = no official logo (text badge). */
+/** Tool name → Simple Icons slug. Keys are normalised names; null = not in Simple Icons, so no CDN request. */
 export const toolAliases: Record<string, string | null> = {
   n8n: "n8n",
   scikitlearn: "scikitlearn",
@@ -18,7 +18,7 @@ export const toolAliases: Record<string, string | null> = {
   reactjs: "react",
   html: "html5",
   css: "css",
-  // Concepts or tools without an official logo: text badge.
+  // Concepts or tools that are not in Simple Icons: a custom icon or file (customIcons.ts, customLogos.ts) or a text badge.
   rag: null,
   ann: null,
   rnn: null,
@@ -29,10 +29,19 @@ export const toolAliases: Record<string, string | null> = {
   xgboost: null,
   chroma: null,
   pinecone: null,
+  llamaindex: null,
+  firecrawl: null,
+  playwright: null,
+  aws: null,
+  groq: null,
+  langfuse: null,
 };
 
 export function normalizeTool(name: string): string {
-  return name.toLowerCase().replace(/\+/g, "plus").replace(/[\s.\-_]/g, "");
+  return name
+    .toLowerCase()
+    .replace(/\+/g, "plus")
+    .replace(/[\s.\-_]/g, "");
 }
 
 /** Slug for https://cdn.simpleicons.org/<slug>, or null when there is no logo to try. */

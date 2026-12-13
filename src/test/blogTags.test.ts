@@ -25,9 +25,20 @@ describe("blog tag navigation", () => {
   });
 
   test("collapsed navigation contains only the 10 most frequent tags", () => {
-    const ranked = rankBlogTags([{ tags: ["K", "J", "I", "H", "G", "F", "E", "D", "C", "B", "A"] }]);
+    const ranked = rankBlogTags([
+      { tags: ["K", "J", "I", "H", "G", "F", "E", "D", "C", "B", "A"] },
+    ]);
     expect(visibleBlogTags(ranked, "", false).map(({ tag }) => tag)).toEqual([
-      "A", "B", "C", "D", "E", "F", "G", "H", "I", "J",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
     ]);
   });
 

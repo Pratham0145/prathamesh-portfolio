@@ -9,6 +9,7 @@
       "Models that earn their keep."
     ],
     "role": "AI / ML Engineer",
+    "company": "6D Technologies",
     "specialization": "Generative AI · Agents · Recommendation Systems",
     "location": "Bengaluru, India",
     "careerStart": "2023-01-01",
@@ -19,7 +20,6 @@
       "linkedin": "https://www.linkedin.com/in/prathamesh-m-patil-810024229",
       "instagram": "",
       "email": "prathameshece2022@gmail.com",
-      "phone": "+91 91875 85706",
       "website": ""
     }
   },
@@ -34,8 +34,8 @@
       "desc": "LangGraph multi-agent systems that plan, call tools and hand off cleanly."
     },
     {
-      "name": "RAG",
-      "desc": "Ingestion, embeddings, vector search and evals that keep answers grounded."
+      "name": "Guardrails & Evals",
+      "desc": "Checks, tracing and evaluation that catch bad output before it ships."
     },
     {
       "name": "ML & Forecasting",

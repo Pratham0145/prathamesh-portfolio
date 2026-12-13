@@ -12,8 +12,15 @@ export function PostTags({ tags, compact = false }: { tags: string[]; compact?: 
         <div className="flex flex-wrap items-center gap-2">
           <span className={label}>Tools</span>
           {tools.map((tag) => (
-            <Link key={tag} to="/blog" search={{ tag }} className={chip} aria-label={`Filter writing by ${tag}`}>
-              <SkillLogo name={tag} className="h-3 w-3 text-[6px]" />{tag}
+            <Link
+              key={tag}
+              to="/blog"
+              search={{ tag }}
+              className={chip}
+              aria-label={`Filter writing by ${tag}`}
+            >
+              <SkillLogo name={tag} className="h-3 w-3 text-[6px]" />
+              {tag}
             </Link>
           ))}
         </div>
@@ -22,7 +29,15 @@ export function PostTags({ tags, compact = false }: { tags: string[]; compact?: 
         <div className="flex flex-wrap items-center gap-2">
           <span className={label}>Topics</span>
           {topics.map((tag) => (
-            <Link key={tag} to="/blog" search={{ tag }} className={chip} aria-label={`Filter writing by ${tag}`}>{tag}</Link>
+            <Link
+              key={tag}
+              to="/blog"
+              search={{ tag }}
+              className={chip}
+              aria-label={`Filter writing by ${tag}`}
+            >
+              {tag}
+            </Link>
           ))}
         </div>
       )}
