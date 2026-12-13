@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prathamesh-portfolio-indol.vercel.app/sitemap.xml
