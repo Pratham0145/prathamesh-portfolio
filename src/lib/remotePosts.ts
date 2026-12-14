@@ -22,11 +22,13 @@ async function listFiles(): Promise<string[]> {
   }
 }
 
-export async function fetchRemotePosts(): Promise<BlogPost[]> {
+/** With `strict`, a listed post that fails to download is an error instead of a silent gap. */
+export async function fetchRemotePosts(strict = false): Promise<BlogPost[]> {
   const names = await listFiles();
   const posts = await Promise.all(
     names.map(async (name) => {
       const res = await fetch(RAW_BASE + encodeURIComponent(name));
+      if (!res.ok && strict) throw new Error(`Post ${name}: ${res.status}`);
       if (!res.ok) return null;
       return parsePost(name, await res.text(), RAW_BASE);
     }),

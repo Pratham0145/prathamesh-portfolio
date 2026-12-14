@@ -6,6 +6,7 @@ featured: false
 group: earlier
 order: 3
 cover: rag-chatbot
+scene: orb
 stack:
   - LangChain
   - LlamaIndex

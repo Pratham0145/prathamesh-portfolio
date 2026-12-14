@@ -9,6 +9,7 @@ import { PostCard } from "@/components/PostCard";
 import { SkillLogo } from "@/components/SkillLogo";
 
 export const Route = createFileRoute("/blog/")({
+  staticData: { sitemap: true },
   validateSearch: (search: Record<string, unknown>): { tag?: string } =>
     typeof search["tag"] === "string" ? { tag: search["tag"] } : {},
   head: () => ({

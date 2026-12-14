@@ -20,11 +20,11 @@ import { scrollToY } from "@/lib/smoothScroll";
 import { ProgressRail } from "@/components/space/ProgressRail";
 import { getRequestOrigin } from "@/lib/origin.functions";
 import shareImage from "@/assets/og-home.jpg.asset.json";
+import { SITE_URL } from "@/lib/site";
 
-const SITE_URL = "https://prathamesh-portfolio-indol.vercel.app";
-const TITLE = "Prathamesh Patil | AI / ML Engineer, Generative AI & RAG";
+const TITLE = "Prathamesh Patil | AI / ML Engineer: LangGraph Agents & LLM Systems, Bengaluru";
 const DESCRIPTION =
-  "Prathamesh Patil is an AI / ML engineer in Bengaluru, India, building production RAG systems, LangGraph multi-agent workflows and LLM applications for telecom.";
+  "Prathamesh Patil is an AI / ML engineer in Bengaluru building LangGraph multi-agent systems, LLM applications and AI platforms for telecom.";
 
 const PERSON_SCHEMA = {
   "@context": "https://schema.org",
@@ -40,16 +40,17 @@ const PERSON_SCHEMA = {
     "https://www.linkedin.com/in/prathamesh-m-patil-810024229",
   ],
   knowsAbout: [
-    "Generative AI",
-    "Retrieval-Augmented Generation",
     "LLM agents",
     "LangGraph",
+    "Generative AI",
+    "Retrieval-Augmented Generation",
     "Recommendation systems",
     "Time-series forecasting",
   ],
 };
 
 export const Route = createFileRoute("/")({
+  staticData: { sitemap: true },
   validateSearch: (search: Record<string, unknown>): { moreProjectsFilter?: string } =>
     typeof search["moreProjectsFilter"] === "string"
       ? { moreProjectsFilter: search["moreProjectsFilter"] }

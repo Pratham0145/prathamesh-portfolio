@@ -60,6 +60,7 @@ describe("projects", () => {
     expect(groups.earlier.map((p) => p.id)).toEqual([
       "reco-engine",
       "revenue-lstm",
+      "rag-chatbot",
       "text-to-rule",
     ]);
     expect(groups.main.some((p) => p.group !== "main")).toBe(false);
@@ -71,6 +72,7 @@ describe("projects", () => {
     expect(moreProjects(candidates).map((project) => project.id)).toEqual([
       "reco-engine",
       "revenue-lstm",
+      "rag-chatbot",
       "text-to-rule",
       "personal-demo",
     ]);

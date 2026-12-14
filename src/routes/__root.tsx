@@ -76,6 +76,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+  staticData: { sitemap: false },
   head: () => ({
     meta: [
       { charSet: "utf-8" },
@@ -116,10 +117,7 @@ function RootShell({ children }: { children: ReactNode }) {
       <head>
         <HeadContent />
 
-        <script
-          async
-          src="https://www.googletagmanager.com/gtag/js?id=G-WR57GJ3LCK"
-        />
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-WR57GJ3LCK" />
 
         <script
           dangerouslySetInnerHTML={{

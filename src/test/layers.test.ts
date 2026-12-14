@@ -66,12 +66,15 @@ describe("layer colors", () => {
 describe("project files", () => {
   const dir = join(import.meta.dir, "../content/projects");
   const files = readdirSync(dir).filter((name) => name.endsWith(".md"));
-  test("the RAG assistant is no longer a project", () => {
-    expect(files).not.toContain("rag-chatbot.md");
-    const titles = files.map(
-      (name) => parseFrontmatter(readFileSync(join(dir, name), "utf8")).data["title"],
-    );
-    expect(titles.filter((title) => /\brag\b/i.test(String(title)))).toEqual([]);
+  test("a RAG project is only ever an earlier project, never a main stop", () => {
+    const rag = files
+      .map((name) => ({ name, data: parseFrontmatter(readFileSync(join(dir, name), "utf8")).data }))
+      .filter(({ data }) => /\brag\b/i.test(String(data["title"])));
+    expect(rag.map(({ name }) => name)).toEqual(["rag-chatbot.md"]);
+    for (const { data } of rag) {
+      expect(data["group"]).toBe("earlier");
+      expect(data["scene"]).toBe("orb");
+    }
   });
   test("every project names a registered scene", () => {
     for (const name of files) {

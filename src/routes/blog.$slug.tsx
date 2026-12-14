@@ -10,6 +10,7 @@ import { PostMarkdown } from "@/components/PostMarkdown";
 import { PostsError } from "@/components/BlogStates";
 
 export const Route = createFileRoute("/blog/$slug")({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: "Writing — Prathamesh" },
